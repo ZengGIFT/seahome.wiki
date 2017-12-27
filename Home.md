@@ -1,1 +1,1 @@
-Welcome to the seahome wiki!
+Welcome to 潜在世界!
